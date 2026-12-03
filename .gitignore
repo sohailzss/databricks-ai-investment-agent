@@ -1,0 +1,62 @@
+# ---------------------------------------------------------------
+# Secrets and local environment (never commit these)
+# ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.env.local
+.databrickscfg
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------------------------------------------------------------
+# Databricks / MLflow local artifacts
+# ---------------------------------------------------------------
+.databricks/
+.bundle/
+mlruns/
+mlartifacts/
+
+# ---------------------------------------------------------------
+# Notebooks
+# ---------------------------------------------------------------
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------
+# Editors and AI assistants (shared .vscode/settings.json and
+# .vscode/extensions.json are intentionally committed)
+# ---------------------------------------------------------------
+.idea/
+.vscode/*.local.json
+.claude/settings.local.json
+
+# ---------------------------------------------------------------
+# OS and Office temporary files
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.log

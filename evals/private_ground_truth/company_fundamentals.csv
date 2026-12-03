@@ -1,0 +1,6 @@
+security_id,q2_revenue_reported,q2_adjusted_eps,q2_margin_metric,guidance_status,sector
+IA-SYN-01,$1.22 billion,$1.41,56.1%,lowered,Semiconductors
+IA-SYN-02,$2.08 billion,$0.98,18.5% EBITDA margin,lowered,Renewable Energy
+IA-SYN-03,$3.45 billion,$1.82,31.4% gross margin,maintained,Consumer Retail
+IA-SYN-04,$2.90 billion,$1.58,14.2% operating margin,raised,Healthcare Services
+IA-SYN-05,$1.78 billion,$2.24,19.7% adjusted operating margin,maintained,Industrials

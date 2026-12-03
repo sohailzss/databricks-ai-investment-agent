@@ -1,0 +1,42 @@
+[
+  {
+    "event_id": "IA-SYN-01-Q2-2026",
+    "security_id": "IA-SYN-01",
+    "event_type": "earnings",
+    "event_date": "2026-07-24",
+    "guidance_action": "lowered",
+    "summary": "Synthetic Compute Company 01 reported Q2 results and lowered its full-year outlook."
+  },
+  {
+    "event_id": "IA-SYN-02-Q2-2026",
+    "security_id": "IA-SYN-02",
+    "event_type": "earnings",
+    "event_date": "2026-08-02",
+    "guidance_action": "lowered",
+    "summary": "Synthetic Energy Company 02 reported Q2 results and lowered its full-year outlook."
+  },
+  {
+    "event_id": "IA-SYN-03-Q2-2026",
+    "security_id": "IA-SYN-03",
+    "event_type": "earnings",
+    "event_date": "2026-08-10",
+    "guidance_action": "maintained",
+    "summary": "Synthetic Retail Company 03 reported Q2 results and maintained its full-year outlook."
+  },
+  {
+    "event_id": "IA-SYN-04-Q2-2026",
+    "security_id": "IA-SYN-04",
+    "event_type": "earnings",
+    "event_date": "2026-07-30",
+    "guidance_action": "raised",
+    "summary": "Synthetic Health Company 04 reported Q2 results and raised its full-year outlook."
+  },
+  {
+    "event_id": "IA-SYN-05-Q2-2026",
+    "security_id": "IA-SYN-05",
+    "event_type": "earnings",
+    "event_date": "2026-08-06",
+    "guidance_action": "maintained",
+    "summary": "Synthetic Industrial Company 05 reported Q2 results and maintained its full-year outlook."
+  }
+]

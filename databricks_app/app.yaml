@@ -1,0 +1,24 @@
+command:
+  - python
+  - -m
+  - uvicorn
+  - runtime.main:app
+  - --host
+  - "0.0.0.0"
+  - --port
+  - "8000"
+env:
+- name: MLFLOW_TRACKING_URI
+  value: databricks
+# Replace with the ID of YOUR MLflow experiment (Experiments page -> open it -> copy the ID).
+# Tip: create the experiment at the same path as [tracing] experiment_name in agent.toml.
+- name: MLFLOW_EXPERIMENT_ID
+  value: '<YOUR_MLFLOW_EXPERIMENT_ID>'
+- name: MLFLOW_ENABLE_ASYNC_TRACE_LOGGING
+  value: "false"
+- name: PIP_INDEX_URL
+  value: https://pypi.org/simple/
+- name: UV_INDEX_URL
+  value: https://pypi.org/simple/
+- name: UV_DEFAULT_INDEX
+  value: https://pypi.org/simple/

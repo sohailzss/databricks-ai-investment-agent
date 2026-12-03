@@ -1,0 +1,6 @@
+benchmark_id,benchmark_name,category,base_index
+IA-BMK-01,Synthetic Broad Market Benchmark 01,Broad Market,100.0
+IA-BMK-02,Synthetic Technology Benchmark 02,Technology,100.0
+IA-BMK-03,Synthetic Energy Benchmark 03,Renewable Energy,100.0
+IA-BMK-04,Synthetic Healthcare Benchmark 04,Healthcare,100.0
+IA-BMK-05,Synthetic Industrial Benchmark 05,Industrials,100.0

@@ -1,0 +1,24 @@
+# Databricks project configuration for the Databricks VS Code extension
+# and the Databricks CLI (bundle). It syncs this folder to your workspace.
+#
+# One-time setup:
+#   databricks auth login --profile investment-ai
+#
+# Then in VS Code: open the Databricks panel and select the "dev" target,
+# or run:  databricks bundle validate   and   databricks bundle deploy
+
+bundle:
+  name: ai-investment-databricks-agent
+
+sync:
+  exclude:
+    - .venv/**
+    - .vscode/**
+    - "**/__pycache__/**"
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      profile: investment-ai
